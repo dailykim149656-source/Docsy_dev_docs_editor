@@ -6,8 +6,9 @@ Use this runbook immediately if a workspace state file, OAuth token, or imported
 Google Docs payload is committed to Git history or otherwise exposed outside the
 trusted runtime environment.
 
-This repository previously tracked `.data/docsy-workspace-state.json`. Treat any
-Google Workspace session material from that file as compromised.
+This repository previously tracked a workspace state file. It was removed from the
+history of every branch and tag on 2026-12-25. Treat any Google Workspace session
+material from that file as compromised.
 
 ## Immediate response
 

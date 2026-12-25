@@ -53,6 +53,7 @@ temp-*.js
 temp-*.ts
 temp-*.tsx
 test-results
+output/gcp-snapshot/
 output/gcp-monitoring/
 output/readme-bundles/
 playwright-report
